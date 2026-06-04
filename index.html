@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İSG Deneme Sınavı</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="exam-shell">
+      <header class="exam-topbar">
+        <div>
+          <p class="eyebrow">6331, tehlike sınıfları ve risk analizi</p>
+          <h1>İSG Deneme Sınavı</h1>
+        </div>
+        <div class="top-actions" aria-label="Sınav durumu">
+          <button class="icon-button" id="shareBtn" type="button" aria-label="Sınavı paylaş" title="Sınavı paylaş">
+            <span aria-hidden="true">↗</span>
+          </button>
+          <button class="icon-button" id="resetBtn" type="button" aria-label="Sınavı sıfırla" title="Sınavı sıfırla">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="status-row" aria-label="İlerleme ve puan">
+        <div class="progress-strip" id="progressStrip"></div>
+        <span class="counter" id="questionCounter">1/50</span>
+        <span class="score-pill wrong" id="wrongScore">× 0</span>
+        <span class="score-pill correct" id="correctScore">✓ 0</span>
+      </section>
+
+      <section class="exam-stage" id="examStage" aria-live="polite">
+        <div class="question-head">
+          <span class="question-number" id="questionNumber">1.</span>
+          <h2 id="questionText"></h2>
+        </div>
+
+        <div class="answers" id="answers"></div>
+
+        <div class="hint-area">
+          <button class="hint-button" id="hintButton" type="button" aria-expanded="false">
+            <span>İpucu göster</span>
+            <span aria-hidden="true">⌄</span>
+          </button>
+          <p class="hint-text" id="hintText" hidden></p>
+        </div>
+      </section>
+
+      <section class="result-stage" id="resultStage" hidden>
+        <p class="eyebrow">Sınav bitti</p>
+        <h2 id="resultTitle">Sonuç</h2>
+        <div class="result-meter" aria-hidden="true">
+          <span id="resultMeter"></span>
+        </div>
+        <p id="resultSummary"></p>
+        <div class="result-actions">
+          <button class="primary-button" id="reviewBtn" type="button">Cevapları incele</button>
+          <button class="secondary-button" id="restartBtn" type="button">Yeniden başla</button>
+        </div>
+        <div class="review-list" id="reviewList" hidden></div>
+      </section>
+
+      <footer class="exam-footer">
+        <button class="secondary-button" id="prevBtn" type="button">Önceki</button>
+        <button class="primary-button" id="nextBtn" type="button">Sonraki</button>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
